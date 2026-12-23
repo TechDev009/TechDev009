@@ -1,4 +1,7 @@
-<img src="./assets/header.png" width="100%" alt="TechDev009 · Open source · TypeScript, Rust and Kotlin">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header.png">
+  <img src="./assets/header.webp" width="100%" alt="TechDev009 · Open source · TypeScript, Rust and Kotlin">
+</picture>
 
 I build open-source tools for developers and coding agents. I want to know which parts of a codebase a change will touch, what an agent is allowed to do, and which checks actually ran.
 
